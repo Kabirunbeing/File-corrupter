@@ -17,7 +17,7 @@ export default function OutputList() {
   };
 
   return (
-    <div className="bg-white p-4 border border-slate-200 rounded-xl">
+    <div className="bg-white p-4 border border-slate-200 rounded-xl transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:shadow-sm">
       <div className="flex items-center justify-between gap-3 mb-3">
         <div className="min-w-0">
           <h2 className="text-slate-900 font-semibold text-sm">Outputs</h2>
@@ -34,7 +34,7 @@ export default function OutputList() {
 
       <ul className="flex flex-col gap-2">
         {outputFiles.map((file, i) => (
-          <li key={i} className="flex flex-row justify-between items-center px-3 py-2 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors">
+          <li key={i} className="flex flex-row justify-between items-center px-3 py-2 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors transition-transform duration-200 ease-out hover:-translate-y-0.5">
             <div className="flex flex-col overflow-hidden min-w-0">
               <span className="text-slate-900 font-medium truncate">{file.name}</span>
               <span className="text-xs text-slate-500">{(file.size / 1024).toFixed(2)} KB</span>

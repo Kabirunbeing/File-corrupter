@@ -328,7 +328,7 @@ export default function MutationControls() {
   };
 
   return (
-    <div className="bg-white p-5 border border-slate-200 rounded-xl flex flex-col gap-5 relative">
+    <div className="bg-white p-5 border border-slate-200 rounded-xl flex flex-col gap-5 relative transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:shadow-sm">
       <div className="absolute top-0 right-0 p-3 text-slate-400 text-xs select-none pointer-events-none">
         Seq #{seqNo}
       </div>

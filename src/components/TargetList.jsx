@@ -16,7 +16,7 @@ export default function TargetList() {
   const activeIndex = useMemo(() => files.findIndex((f) => f.id === activeFileId), [files, activeFileId]);
 
   return (
-    <div className="bg-white border border-slate-200 rounded-xl p-4">
+    <div className="bg-white border border-slate-200 rounded-xl p-4 transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:shadow-sm">
       <div className="flex items-center justify-between pb-2 mb-3">
         <h2 className="text-slate-900 font-semibold text-sm">Targets</h2>
         <span className="text-xs text-slate-500">{files.length}</span>

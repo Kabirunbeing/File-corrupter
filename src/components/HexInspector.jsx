@@ -21,7 +21,7 @@ export default function HexInspector() {
   const mutatedPreview = latestOutput?.preview || null;
 
   return (
-    <div className="bg-white border border-slate-200 rounded-xl p-4">
+    <div className="bg-white border border-slate-200 rounded-xl p-4 transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:shadow-sm">
       <div className="flex items-center justify-between pb-2 mb-3">
         <h2 className="text-slate-900 font-semibold text-sm">Hex inspector</h2>
         <span className="text-xs text-slate-500 truncate max-w-[50%]">{active ? active.name : 'No active target'}</span>

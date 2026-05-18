@@ -54,7 +54,8 @@ export default function FileUpload() {
 
   return (
     <div 
-      className={`rounded-xl border border-dashed p-10 flex flex-col items-center justify-center text-center cursor-pointer transition-colors bg-white
+      className={`rounded-xl border border-dashed p-10 flex flex-col items-center justify-center text-center cursor-pointer bg-white
+        transition-colors transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:shadow-sm active:translate-y-0
         ${isDragOver ? 'border-slate-900 bg-slate-50' : 'border-slate-200 hover:border-slate-300'}`}
       onDrop={onDrop}
       onDragOver={onDragOver}
